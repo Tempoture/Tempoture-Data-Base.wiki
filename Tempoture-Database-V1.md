@@ -1,0 +1,1 @@
+This is first physical schema for the Temperature Database.
